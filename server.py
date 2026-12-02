@@ -5,13 +5,6 @@ if __name__ == "__main__":
     # Start local server here
     pass
 
-from flask import Flask, jsonify
-
-app = Flask(__name__)
-
-@app.route("/")
-def home():
-    return jsonify({"message": "Python server is running on Vercel"})
 
 def get_status():
     return {
