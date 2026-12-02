@@ -5,13 +5,7 @@ from http.server import BaseHTTPRequestHandler
 import json
 
 from server import get_status, process_request
-from flask import Flask, jsonify
 
-app = Flask(__name__)
-
-@app.route("/")
-def home():
-    return jsonify({"message": "Python server is running on Vercel"})
 
 class handler(BaseHTTPRequestHandler):
 
